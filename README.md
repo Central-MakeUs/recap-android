@@ -23,13 +23,13 @@
 
 ## 주요 기능
 
-| 기능 | 설명 |
-|:--|:--|
-| 스크린샷 정리 | 앨범에서 여러 장을 선택해 한 번에 정리할 수 있어요. |
-| AI 요약 | 이미지 속 내용을 분석해 제목과 핵심 요약을 만들어요. |
-| 자동 분류 | 장소·맛집, 일정·예약, 쇼핑·상품 등 알맞은 유형으로 나눠요. |
-| 내용 검색 | 제목과 요약은 물론, 이미지 속 텍스트까지 검색할 수 있어요. |
-| 빠른 공유 | 방금 캡처한 화면을 Android 공유 시트에서 Recap으로 바로 보낼 수 있어요. |
+| 기능          | 설명                                                                    |
+|:--------------|:------------------------------------------------------------------------|
+| 스크린샷 정리 | 앨범에서 여러 장을 선택해 한 번에 정리할 수 있어요.                     |
+| AI 요약       | 이미지 속 내용을 분석해 제목과 핵심 요약을 만들어요.                    |
+| 자동 분류     | 장소·맛집, 일정·예약, 쇼핑·상품 등 알맞은 유형으로 나눠요.              |
+| 내용 검색     | 제목과 요약은 물론, 이미지 속 텍스트까지 검색할 수 있어요.              |
+| 빠른 공유     | 방금 캡처한 화면을 Android 공유 시트에서 Recap으로 바로 보낼 수 있어요. |
 
 ## 미리 보기
 
@@ -48,7 +48,7 @@
 
 ## 기술 스택
 
-| 영역                   | 기술                                                      |
+| 영역                 | 기술                                                    |
 |:---------------------|:--------------------------------------------------------|
 | Language             | Kotlin 2.4                                              |
 | UI                   | Jetpack Compose, Material 3, Lottie                     |
@@ -61,7 +61,7 @@
 | Persistence          | Room, DataStore                                         |
 | Image                | Coil                                                    |
 | Observability        | Timber, Firebase Crashlytics, Firebase Performance      |
-| Analysis             | 서버 기반 OCR·AI 분석                                         |
+| Analysis             | 서버 기반 OCR·AI 분석                                   |
 | Test                 | JUnit 5, Compose Preview Screenshot Testing             |
 
 ## 프로젝트 구조
@@ -89,31 +89,32 @@ Recap은 `:app`을 중심으로 재사용 계층인 `:core:*`와 화면 단위 �
 
 ## 앱 정보
 
-| 항목                   | 값                       |
-|:-----------------------|:-------------------------|
-| Package                | `com.chalkak.recap`      |
-| minSdk                 | 30                       |
-| targetSdk / compileSdk | 37 / 37.2                |
-| Kotlin / AGP           | 2.4.10 / 9.3.1           |
-| JDK                    | 17                       |
-| Version                | `1.2` (`versionCode` 13) |
-| Build types            | debug, qa, release       |
+| 항목                   | 값                         |
+|:-----------------------|:---------------------------|
+| Package                | `com.chalkak.recap`        |
+| minSdk                 | 30                         |
+| targetSdk / compileSdk | 37 / 37.2                  |
+| Kotlin / AGP           | 2.4.10 / 9.3.1             |
+| JDK                    | 17                         |
+| Version                | `1.2.1` (`versionCode` 14) |
+| Build types            | debug, qa, release         |
 
 ## 문서
 
-| 문서                                                                           | 내용                                             |
-|:-----------------------------------------------------------------------------|:-----------------------------------------------|
-| [`docs/PROJECT.md`](docs/PROJECT.md)                                         | 프로젝트 구조와 개발 컨벤션                                |
-| [`docs/TESTING.md`](docs/TESTING.md)                                         | 테스트 및 검증 정책                                    |
-| [`docs/qa/GUIDE.md`](docs/qa/GUIDE.md)                                       | 디자인 QA(스크린샷·VM) 오케스트라 지침                       |
-| [`docs/LOCAL_DATA.md`](docs/LOCAL_DATA.md)                                   | 로컬 데이터 구조와 저장 정책                               |
+| 문서                                                                         | 내용                                             |
+|:-----------------------------------------------------------------------------|:-------------------------------------------------|
+| [`docs/PROJECT.md`](docs/PROJECT.md)                                         | 프로젝트 구조와 개발 컨벤션                      |
+| [`docs/TESTING.md`](docs/TESTING.md)                                         | 테스트 및 검증 정책                              |
+| [`docs/qa/GUIDE.md`](docs/qa/GUIDE.md)                                       | 디자인 QA(스크린샷·VM) 오케스트라 지침           |
+| [`docs/LOCAL_DATA.md`](docs/LOCAL_DATA.md)                                   | 로컬 데이터 구조와 저장 정책                     |
 | [`docs/ANALYSIS_DATA_SOURCE.md`](docs/ANALYSIS_DATA_SOURCE.md)               | Mock/Remote build-time (`USE_MOCK_BACKEND`) 선택 |
-| [`docs/MOCK_REMOTE_CHANGE.md`](docs/MOCK_REMOTE_CHANGE.md)                   | 제거된 런타임 Mock/Remote 전환 계층 역사 스냅샷               |
-| [`docs/SCREENSHOT_MOCK_DATA.md`](docs/SCREENSHOT_MOCK_DATA.md)               | Mock 스크린샷 분석 결과 계약                             |
-| [`docs/ORGANIZE_OVERLAY_NAVIGATION.md`](docs/ORGANIZE_OVERLAY_NAVIGATION.md) | 스크린샷 정리 플로우와 내비게이션 구조                          |
-| [`docs/BACKLOG.md`](docs/BACKLOG.md)                                         | 후속 작업 백로그                                      |
-| [`docs/handoff/HANDOFF.md`](docs/handoff/HANDOFF.md)                         | 3단 워크플로우 전용 Codex ↔ Cursor handoff 채널          |
+| [`docs/MOCK_REMOTE_CHANGE.md`](docs/MOCK_REMOTE_CHANGE.md)                   | 제거된 런타임 Mock/Remote 전환 계층 역사 스냅샷  |
+| [`docs/SCREENSHOT_MOCK_DATA.md`](docs/SCREENSHOT_MOCK_DATA.md)               | Mock 스크린샷 분석 결과 계약                     |
+| [`docs/ORGANIZE_OVERLAY_NAVIGATION.md`](docs/ORGANIZE_OVERLAY_NAVIGATION.md) | 스크린샷 정리 플로우와 내비게이션 구조           |
+| [`docs/BACKLOG.md`](docs/BACKLOG.md)                                         | 후속 작업 백로그                                 |
+| [`docs/handoff/HANDOFF.md`](docs/handoff/HANDOFF.md)                         | 3단 워크플로우 전용 Codex ↔ Cursor handoff 채널  |
 
 ## 링크
+
 - [recap_backend](https://github.com/Central-MakeUs/recap_backend)
 - [recap-iOS](https://github.com/Central-MakeUs/recap-iOS)
